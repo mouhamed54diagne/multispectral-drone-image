@@ -1,0 +1,34 @@
+==========================================================
+BILAN GLOBAL - DIAGNOSTIC NIR / REG / NDRE
+==========================================================
+Scenes analysees : 179
+
+MOYENNES DES STATISTIQUES PAR SCENE
+NIR moyen : 13.003770
+REG moyen : 10.099186
+NDRE moyen : 0.105062
+NDRE mediane moyenne : 0.101773
+Ratio median NIR/REG moyen : 1.231553
+Correlation NIR/REG moyenne : 0.875660
+
+DISTRIBUTION NDRE - ECHANTILLONS DE PIXELS
+Nombre de pixels echantillonnes : 3580000
+Minimum : -0.500292
+Percentile 5 : -0.061063
+Percentile 25 : 0.039486
+Mediane : 0.107658
+Moyenne : 0.105004
+Percentile 75 : 0.173378
+Percentile 95 : 0.260220
+Maximum : 0.605206
+
+PROPORTIONS NDRE - ECHANTILLONS DE PIXELS
+NDRE negatif : 14.80 %
+NDRE entre -0.05 et 0.05 : 21.92 %
+NDRE entre 0.05 et 0.10 : 18.57 %
+NDRE entre 0.10 et 0.20 : 35.99 %
+NDRE superieur a 0.20 : 17.18 %
+
+FICHIERS
+C:\Users\diagn\Multispectral_Drone_Project_V2\07_INDICES\results\diagnostic_complet_ndre\rapport_detaille_nir_reg_ndre.csv
+C:\Users\diagn\Multispectral_Drone_Project_V2\07_INDICES\results\diagnostic_complet_ndre\bilan_global_ndre.txt

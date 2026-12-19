@@ -1,0 +1,1325 @@
+===========================================================================
+ANALYSE DES METADONNEES TIFF
+===========================================================================
+Nombre de séquences complètes : 179
+Séquences examinées : ['0000', '0089', '0178']
+
+###########################################################################
+SEQUENCE : 0000
+###########################################################################
+
+---------------------------------------------------------------------------
+BANDE : GRE
+FICHIER : IMG_191106_100048_0000_GRE.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "550 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:00:48",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"163.174362\"\n Camera:IrradiancePitch=\"19.152170\"\n Camera:IrradianceRoll=\"1.913153\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"0\"\n Camera:Yaw=\"162.677994\"\n Camera:Pitch=\"4.160000\"\n Camera:Roll=\"1.812000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"50.227295\"\n Camera:LineReadoutTime=\"23076\"\n Camera:PrincipalPoint=\"2.311112,1.883681\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1646.995263914,0,0,1646.995263914\"\n Camera:FisheyePolynomial=\"0,1,0.013170336,-0.141357046\"\n Camera:GPSXYAccuracy=\"0.537000\"\n Camera:GPSZAccuracy=\"0.950000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"EBEE3E5CBCA91F046D3BE732AFD88230\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,13,1,1,600,343,36,2,600,5848,643,3,600,65535,15797\"\n Camera:CalibrationMeasurement=\"1,0.00628930817610063,495\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,14,1\r,1,600,345,41\r,2,600,5775,671\r,3,600,65535,16922\r\"\n Camera:IrradianceSensitivitiesGolden=\"282.38768,54.2517112\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>350570.270663024,3266.195699716968,5090.388933475975\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Green</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>550.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>74.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7112500796175818,1.0029743219631202,-1.6644424521350065,1.3068914414350388,-0.6704316477608886,0.4649764639607605,-0.5149385654262065,0.0880010073407530,-0.0313612739711152,-0.8507882747434717,0.7586841318724558,0.0756300379250413,0.9656266435557901,-0.9900143331300352,0.0770672623987198</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>577,403</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nUcvkJQAAAACFCs8AAQBkAA8w/kL9UYNBQTb3PjDb5yUAAAAAXwrMAAEAZADpkP9CZHuHQR/8ib/L4+olAAAAADcKyQABAGQA1G/+QmM5bkEAMlfAh/HtJQAAAAA5CskAAQBkAPXT/kIUTGVBEBJOv8n98CUAAAAAIQrHAAEAZAArI/5C8CtQQX5wTsCADPQlAAAAAO8JwwABAGQAVwkAQy+5yUCEzcXATBj3JQAAAABwCs4AAQBkACe/AEOcZEc/iLQBwPYo+iUAAAAAIgrHAAEAZABwLwBDyCwrP5XUmMBUNv0lAAAAAPwJxAABAGQAO9EAQ98Xjz9C6IfA20sAJgAAAAAGCsUAAQBkAEhrAUNG7nE/4FY8wOJMAyYAAAAAEQrGAAEAZADSegFDMs0xPvy6MsASXQYmAAAAAOMJwgABAGQAhM0AQ/zdVD+xS0fA2GsJJgAAAADZCb4AAQBkAJUeAENPoYW/DcWDwIZ5DCYAAAAAhwm7AAEAZAByjgBD/Bo/v2HFcMDOdw8mAAAAAJEJvAABAGQA+dABQ9KlX7/y3qu/+4USJgAAAADfCcIAAQBkAMSEAkMapOG+ycm/vxqTFSYAAAAA1QnBAAEAZABjvQJDEyixvvQLPcBgoxgmAAAAAKkJvgABAGQA2eMCQ5WYSUCns2HA+K4bJgAAAACJCbsAAQBkANeSAkMGf5NADZqFwBy3HiYAAAAAhQm7AAEAZABOHQJDrVjEQES0WsBCxCEmAAAAAKsJvgABAGQA/5UBQ/9/5UA82yrA39MkJgAAAACrCb4AAQBkAGN1AUMAS/tAfnYfwHnkJyYAAAAAuwm/AAEAZACtXQFDb/YAQQG9OMDA7yomAAAAAKkJvgABAGQAI1cCQ9XPIEGRxknAgfstJgAAAACECbsAAQBkAGb5A0PW7iFBIYIywMcKMSYAAAAAqwm+AAEAZABWWARDc28cQQkjKMAWFTQmAAAAAKEJvQABAGQAIbsDQ9f4L0Gwsz7AuCU3JgAAAAChCb0AAQBkAOeKA0NxQidBQ1YgwP8wOiYAAAAAigm7AAEAZAB+EARDo4UqQdttT8C3QD0mAAAAAJYJvQABAGQAoqkEQwLFLkGkWj3A4U5AJgAAAACkCb0AAQBkAHwhBUOBfTZBkKQfv6RbQyYAAAAAigm8AAEAZABAQgVDL/UoQf3Dmr1ZbEYmAAAAAJYJvAABAGQAfzYFQyxuNkE6va2/ZnxJJgAAAACnCb4AAQBkAA4aBUNBli5Bztm8v0KKTCYAAAAAYgm4AAEAZACp/wRDkPsbQVVOa8Bqmk8mAAAAAGQJuQABAGQA/PYEQy8iMkEGvFPAsqZSJgAAAADHCKwAAQBkAOlsBEN4WStB0aipwHa1VSYAAAAAggm7AAEAZABDqAVDml5MQWGTBT8pwlgmAAAAANMJwQABAGQA5OcFQwMQW0EE0DO/edBbJgAAAABsCbkAAQBkAIZeBkMXcTtBjVeTwDvdXiYAAAAAwgnAAAEAZADl/gZDQBQ5QeEFDL/c6mEmAAAAAG8JuQABAGQAetgFQ0ZaK0GzhSzA5fVkJgAAAABoCbkAAQBkAC8BBUOfBgdBIRcxwHcGaCYAAAAAnwm9AAEAZACBEQRDD3geQdeZ3r8nFWsmAAAAAC8JtAABAGQADogEQ/gqEkH/9VHAhh9uJgAAAACiCb0AAQBkAPorBUPtAiBBudjvvrgscSYAAAAAhwm7AAEAZAB3hwRD51waQYC9E8ACO3QmAAAAAHsJugABAGQAHWsEQ5A7BEHR7kfAqkl3JgAAAABECbYAAQBkAHzAA0PuVe5AoXZvwOJTeiYAAAAANQmuAAEAZADiEwNDkq3OQK86psDRXn0mAAAAAOIIrgABAGQAWlIEQ/eh8EBde6O/\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_GRE.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_GRE.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:10:45",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:00:48",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000276923)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(81.599)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (47.3399)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (55.7983)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(18.2546)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (0) (48)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "38EF45AF4E6003939CC55D8882370602",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(11.8182)",
+    "EXIF_SpectralSensitivity": "550 nm",
+    "EXIF_SubSecTime": "204178",
+    "EXIF_SubSecTime_Digitized": "878239",
+    "EXIF_SubSecTime_Original": "204178"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : RED
+FICHIER : IMG_191106_100048_0000_RED.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "660 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:00:48",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"163.174362\"\n Camera:IrradiancePitch=\"19.152170\"\n Camera:IrradianceRoll=\"1.913153\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"1\"\n Camera:Yaw=\"162.677994\"\n Camera:Pitch=\"4.160000\"\n Camera:Roll=\"1.812000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"48.863647\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.296483239006418,0.0775795258267056,0.0690937972613575\"\n Camera:PrincipalPoint=\"2.35189,1.860177\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1656.131697325,0,0,1656.131697325\"\n Camera:FisheyePolynomial=\"0,1,0.013229481,-0.142634112\"\n Camera:GPSXYAccuracy=\"0.537000\"\n Camera:GPSZAccuracy=\"0.950000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"EBEE3E5CBCA91F046D3BE732AFD88230\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,30,7,1,600,748,176,2,600,12716,2940,3,600,65535,65535\"\n Camera:CalibrationMeasurement=\"1,0.00311526479750779,511\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,33,8\r,1,600,818,210\r,2,600,13685,3462\r,3,600,65535,65535\r\"\n Camera:IrradianceSensitivitiesGolden=\"367.84662,97.5327952\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>295062.84591040394,4699.920860650518,2913.837270543689\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Red</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>660.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>75.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7287204197395661,1.0010364938152081,-1.7792911838923517,1.5756625665708353,-0.7570874398519276,0.3937579280886791,-0.4979100495846166,0.2258925832974301,-0.1292036159497072,-0.7732305147637979,0.5596610851744382,0.0605778565276647,1.0346494143200009,-0.7159146982194351,-0.1726510740883038</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>1086,31,138,103,875,132,563,885,1113,932</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nUcvkJQAAAADzDOECAQBkAA8w/kL9UYNBQTb3PjDb5yUAAAAA6AzfAgEAZADpkP9CZHuHQR/8ib/L4+olAAAAAKMM0AIBAGQA1G/+QmM5bkEAMlfAh/HtJQAAAACRDMsCAQBkAPXT/kIUTGVBEBJOv8n98CUAAAAAkQzLAgEAZAArI/5C8CtQQX5wTsCADPQlAAAAAGoMwwIBAGQAVwkAQy+5yUCEzcXATBj3JQAAAADODNkCAQBkACe/AEOcZEc/iLQBwPYo+iUAAAAAjgzKAgEAZABwLwBDyCwrP5XUmMBUNv0lAAAAAEwMvAIBAGQAO9EAQ98Xjz9C6IfA20sAJgAAAABZDL8CAQBkAEhrAUNG7nE/4FY8wOJMAyYAAAAAZgzCAgEAZADSegFDMs0xPvy6MsASXQYmAAAAACsMtQIBAGQAhM0AQ/zdVD+xS0fA2GsJJgAAAAAZDLECAQBkAJUeAENPoYW/DcWDwIZ5DCYAAAAAsQuZAgEAZAByjgBD/Bo/v2HFcMDOdw8mAAAAANYLogIBAGQA+dABQ9KlX7/y3qu/+4USJgAAAAAwDLYCAQBkAMSEAkMapOG+ycm/vxqTFSYAAAAADAyuAgEAZABjvQJDEyixvvQLPcBgoxgmAAAAAO4LpwIBAGQA2eMCQ5WYSUCns2HA+K4bJgAAAAClC5cCAQBkANeSAkMGf5NADZqFwBy3HiYAAAAAwAudAgEAZABOHQJDrVjEQES0WsBCxCEmAAAAAO8LpwIBAGQA/5UBQ/9/5UA82yrA39MkJgAAAADlC6sCAQBkAGN1AUMAS/tAfnYfwHnkJyYAAAAAAgyrAgEAZACtXQFDb/YAQQG9OMDA7yomAAAAAOcLpQIBAGQAI1cCQ9XPIEGRxknAgfstJgAAAACwC5kCAQBkAGb5A0PW7iFBIYIywMcKMSYAAAAA5QulAgEAZABWWARDc28cQQkjKMAWFTQmAAAAANgLogIBAGQAIbsDQ9f4L0Gwsz7AuCU3JgAAAADaC6MCAQBkAOeKA0NxQidBQ1YgwP8wOiYAAAAAuAubAgEAZAB+EARDo4UqQdttT8C3QD0mAAAAANELoQIBAGQAoqkEQwLFLkGkWj3A4U5AJgAAAADXC6ICAQBkAHwhBUOBfTZBkKQfv6RbQyYAAAAAuQubAgEAZABAQgVDL/UoQf3Dmr1ZbEYmAAAAAM8LoAIBAGQAfzYFQyxuNkE6va2/ZnxJJgAAAADTC6ECAQBkAA4aBUNBli5Bztm8v0KKTCYAAAAAoguWAgEAZACp/wRDkPsbQVVOa8Bqmk8mAAAAAIoLkAIBAGQA/PYEQy8iMkEGvFPAsqZSJgAAAADbCmoCAQBkAOlsBEN4WStB0aipwHa1VSYAAAAAhguQAgEAZABDqAVDml5MQWGTBT8pwlgmAAAAAB4MsgIBAGQA5OcFQwMQW0EE0DO/edBbJgAAAACWC5MCAQBkAIZeBkMXcTtBjVeTwDvdXiYAAAAAAQyrAgEAZADl/gZDQBQ5QeEFDL/c6mEmAAAAAJcLlAIBAGQAetgFQ0ZaK0GzhSzA5fVkJgAAAACOC5ICAQBkAC8BBUOfBgdBIRcxwHcGaCYAAAAAzgugAgEAZACBEQRDD3geQdeZ3r8nFWsmAAAAAIYLkAIBAGQADogEQ/gqEkH/9VHAhh9uJgAAAACFC5ACAQBkAPorBUPtAiBBudjvvrgscSYAAAAAzQugAgEAZAB3hwRD51waQYC9E8ACO3QmAAAAALoLmwIBAGQAHWsEQ5A7BEHR7kfAqkl3JgAAAABvC4sCAQBkAHzAA0PuVe5AoXZvwOJTeiYAAAAAFwt3AgEAZADiEwNDkq3OQK86psDRXn0mAAAAAEELgQIBAGQAWlIEQ/eh8EBde6O/\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                 \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_RED.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_RED.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:10:45",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:00:48",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000369231)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(81.599)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (47.3399)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (55.7983)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(18.2546)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (0) (48)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "55CA7F6F66B6F8D3C1B17F9672D9350E",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(11.4032)",
+    "EXIF_SpectralSensitivity": "660 nm",
+    "EXIF_SubSecTime": "204040",
+    "EXIF_SubSecTime_Digitized": "878239",
+    "EXIF_SubSecTime_Original": "204040"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : REG
+FICHIER : IMG_191106_100048_0000_REG.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "735 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:00:48",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"163.174362\"\n Camera:IrradiancePitch=\"19.152170\"\n Camera:IrradianceRoll=\"1.913153\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"2\"\n Camera:Yaw=\"162.677994\"\n Camera:Pitch=\"4.160000\"\n Camera:Roll=\"1.812000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"50.714294\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.0369890203590943,-0.0457207217589037,0.0877762657932028\"\n Camera:PrincipalPoint=\"2.340242,1.910175\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1659.302783411,0,0,1659.302783411\"\n Camera:FisheyePolynomial=\"0,1,0.010949828,-0.138282297\"\n Camera:GPSXYAccuracy=\"0.537000\"\n Camera:GPSZAccuracy=\"0.950000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"EBEE3E5CBCA91F046D3BE732AFD88230\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,10,4,1,600,256,105,2,600,4343,1761,3,600,65535,42850\"\n Camera:CalibrationMeasurement=\"1,0.0144927536231884,531\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,8,3\r,1,600,212,84\r,2,600,3537,1380\r,3,600,65535,34176\r\"\n Camera:IrradianceSensitivitiesGolden=\"114.849048,43.9905624\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>83293.92871009294,4953.444752020806,648.4517396391733\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Red edge</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>735.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>10.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>74.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7199003027549731,1.1710526780455064,-2.1557080837633666,1.9825847560880445,-0.9727693192215836,0.5242696171055437,-0.7721513853311731,0.5180656263447925,-0.2307231848817287,-1.3654965178397713,1.1177609354056386,0.0643175620424751,1.5245039413395438,-1.2683898219022649,-0.0860296363926711</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>60,537,1005,694</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nUcvkJQAAAABCA0YBAQBkAA8w/kL9UYNBQTb3PjDb5yUAAAAAMgNAAQEAZADpkP9CZHuHQR/8ib/L4+olAAAAACwDPgEBAGQA1G/+QmM5bkEAMlfAh/HtJQAAAAAmAzsBAQBkAPXT/kIUTGVBEBJOv8n98CUAAAAAKwM9AQEAZAArI/5C8CtQQX5wTsCADPQlAAAAACcDPAEBAGQAVwkAQy+5yUCEzcXATBj3JQAAAAAqAz0BAQBkACe/AEOcZEc/iLQBwPYo+iUAAAAAMAM/AQEAZABwLwBDyCwrP5XUmMBUNv0lAAAAABUDNQEBAGQAO9EAQ98Xjz9C6IfA20sAJgAAAAAXAzUBAQBkAEhrAUNG7nE/4FY8wOJMAyYAAAAAIwM6AQEAZADSegFDMs0xPvy6MsASXQYmAAAAAA0DMQEBAGQAhM0AQ/zdVD+xS0fA2GsJJgAAAAACAy4BAQBkAJUeAENPoYW/DcWDwIZ5DCYAAAAA7AIlAQEAZAByjgBD/Bo/v2HFcMDOdw8mAAAAAPwCKwEBAGQA+dABQ9KlX7/y3qu/+4USJgAAAAAPAzMBAQBkAMSEAkMapOG+ycm/vxqTFSYAAAAAAwMuAQEAZABjvQJDEyixvvQLPcBgoxgmAAAAAP4CLAEBAGQA2eMCQ5WYSUCns2HA+K4bJgAAAADrAiQBAQBkANeSAkMGf5NADZqFwBy3HiYAAAAA8gInAQEAZABOHQJDrVjEQES0WsBCxCEmAAAAAP0CLAEBAGQA/5UBQ/9/5UA82yrA39MkJgAAAAABAy0BAQBkAGN1AUMAS/tAfnYfwHnkJyYAAAAA/gIsAQEAZACtXQFDb/YAQQG9OMDA7yomAAAAAPICJwEBAGQAI1cCQ9XPIEGRxknAgfstJgAAAADsAiUBAQBkAGb5A0PW7iFBIYIywMcKMSYAAAAA/gIsAQEAZABWWARDc28cQQkjKMAWFTQmAAAAAPgCKgEBAGQAIbsDQ9f4L0Gwsz7AuCU3JgAAAAD3AikBAQBkAOeKA0NxQidBQ1YgwP8wOiYAAAAA8gInAQEAZAB+EARDo4UqQdttT8C3QD0mAAAAAPMCJwEBAGQAoqkEQwLFLkGkWj3A4U5AJgAAAAD6AioBAQBkAHwhBUOBfTZBkKQfv6RbQyYAAAAA8gInAQEAZABAQgVDL/UoQf3Dmr1ZbEYmAAAAAPQCKAEBAGQAfzYFQyxuNkE6va2/ZnxJJgAAAAD6AioBAQBkAA4aBUNBli5Bztm8v0KKTCYAAAAA5QIiAQEAZACp/wRDkPsbQVVOa8Bqmk8mAAAAAOUCIgEBAGQA/PYEQy8iMkEGvFPAsqZSJgAAAACzAg4BAQBkAOlsBEN4WStB0aipwHa1VSYAAAAA6wIlAQEAZABDqAVDml5MQWGTBT8pwlgmAAAAAAkDMAEBAGQA5OcFQwMQW0EE0DO/edBbJgAAAADoAiMBAQBkAIZeBkMXcTtBjVeTwDvdXiYAAAAAAwMuAQEAZADl/gZDQBQ5QeEFDL/c6mEmAAAAAOgCIwEBAGQAetgFQ0ZaK0GzhSzA5fVkJgAAAADlAiIBAQBkAC8BBUOfBgdBIRcxwHcGaCYAAAAA9wIpAQEAZACBEQRDD3geQdeZ3r8nFWsmAAAAANICGwEBAGQADogEQ/gqEkH/9VHAhh9uJgAAAAD6AioBAQBkAPorBUPtAiBBudjvvrgscSYAAAAA8AImAQEAZAB3hwRD51waQYC9E8ACO3QmAAAAAOsCJAEBAGQAHWsEQ5A7BEHR7kfAqkl3JgAAAADiAiEBAQBkAHzAA0PuVe5AoXZvwOJTeiYAAAAA0gIbAQEAZADiEwNDkq3OQK86psDRXn0mAAAAAMACEwEBAGQAWlIEQ/eh8EBde6O/\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                   \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_REG.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_REG.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:10:45",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:00:48",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.00182308)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(81.599)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (47.3399)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (55.7983)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(18.2546)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (0) (48)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "CF84C50325958D4E65AE630FA94E45C9",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(9.09941)",
+    "EXIF_SpectralSensitivity": "735 nm",
+    "EXIF_SubSecTime": "201351",
+    "EXIF_SubSecTime_Digitized": "878239",
+    "EXIF_SubSecTime_Original": "201351"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : NIR
+FICHIER : IMG_191106_100048_0000_NIR.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "790 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:00:48",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"163.174362\"\n Camera:IrradiancePitch=\"19.152170\"\n Camera:IrradianceRoll=\"1.913153\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"3\"\n Camera:Yaw=\"162.677994\"\n Camera:Pitch=\"4.160000\"\n Camera:Roll=\"1.812000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"50.500000\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.440631178770898,-0.209049976611507,0.0726561165550952\"\n Camera:PrincipalPoint=\"2.377231,1.910893\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1651.837281408,0,0,1651.837281408\"\n Camera:FisheyePolynomial=\"0,1,0.015436115,-0.148050995\"\n Camera:GPSXYAccuracy=\"0.537000\"\n Camera:GPSZAccuracy=\"0.950000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"EBEE3E5CBCA91F046D3BE732AFD88230\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,40,20,1,600,996,496,2,600,17060,8265,3,600,65535,65535\"\n Camera:CalibrationMeasurement=\"1,0.00427350427350427,499\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,38,19\r,1,600,947,486\r,2,600,15769,7882\r,3,600,65535,65535\"\n Camera:IrradianceSensitivitiesGolden=\"614.221848,312.698984\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>297483.5831981083,4992.104305104902,2874.2711242474256\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>NIR</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>790.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>76.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7330394712308970,1.2033378707503366,-2.5150621978022691,2.6099075814655466,-1.2431952915259921,0.4977865020318936,-0.7949094573349318,0.5973571896916126,-0.2847446532628041,-1.2565288880231411,1.1216989197978078,0.0004844658883251,1.3635988475623524,-1.1820644247552985,-0.0475084211620760</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>729,191,1094,580</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nUcvkJQAAAACSC6kFAQBkAA8w/kL9UYNBQTb3PjDb5yUAAAAAfgufBQEAZADpkP9CZHuHQR/8ib/L4+olAAAAAEILggUBAGQA1G/+QmM5bkEAMlfAh/HtJQAAAAA4C30FAQBkAPXT/kIUTGVBEBJOv8n98CUAAAAAKgt2BQEAZAArI/5C8CtQQX5wTsCADPQlAAAAAPkKXgUBAGQAVwkAQy+5yUCEzcXATBj3JQAAAAB7C54FAQBkACe/AEOcZEc/iLQBwPYo+iUAAAAAJAtzBQEAZABwLwBDyCwrP5XUmMBUNv0lAAAAAPkKXgUBAGQAO9EAQ98Xjz9C6IfA20sAJgAAAAAKC2YFAQBkAEhrAUNG7nE/4FY8wOJMAyYAAAAAKQt2BQEAZADSegFDMs0xPvy6MsASXQYmAAAAANcKTQUBAGQAhM0AQ/zdVD+xS0fA2GsJJgAAAADACkIFAQBkAJUeAENPoYW/DcWDwIZ5DCYAAAAAZwoWBQEAZAByjgBD/Bo/v2HFcMDOdw8mAAAAAJYKLQUBAGQA+dABQ9KlX7/y3qu/+4USJgAAAADdClAFAQBkAMSEAkMapOG+ycm/vxqTFSYAAAAAsgo7BQEAZABjvQJDEyixvvQLPcBgoxgmAAAAAJwKMQUBAGQA2eMCQ5WYSUCns2HA+K4bJgAAAABYCg8FAQBkANeSAkMGf5NADZqFwBy3HiYAAAAAdgoeBQEAZABOHQJDrVjEQES0WsBCxCEmAAAAAJIKLAUBAGQA/5UBQ/9/5UA82yrA39MkJgAAAACUCi0FAQBkAGN1AUMAS/tAfnYfwHnkJyYAAAAAqQo3BQEAZACtXQFDb/YAQQG9OMDA7yomAAAAAJIKLAUBAGQAI1cCQ9XPIEGRxknAgfstJgAAAABtChoFAQBkAGb5A0PW7iFBIYIywMcKMSYAAAAAkQosBQEAZABWWARDc28cQQkjKMAWFTQmAAAAAIoKKAUBAGQAIbsDQ9f4L0Gwsz7AuCU3JgAAAACRCiwFAQBkAOeKA0NxQidBQ1YgwP8wOiYAAAAAbwoaBQEAZAB+EARDo4UqQdttT8C3QD0mAAAAAI0KKgUBAGQAoqkEQwLFLkGkWj3A4U5AJgAAAACKCigFAQBkAHwhBUOBfTZBkKQfv6RbQyYAAAAAeAofBQEAZABAQgVDL/UoQf3Dmr1ZbEYmAAAAAHwKIQUBAGQAfzYFQyxuNkE6va2/ZnxJJgAAAACPCioFAQBkAA4aBUNBli5Bztm8v0KKTCYAAAAATgoLBQEAZACp/wRDkPsbQVVOa8Bqmk8mAAAAAEcKBwUBAGQA/PYEQy8iMkEGvFPAsqZSJgAAAACVCbAEAQBkAOlsBEN4WStB0aipwHa1VSYAAAAAZgoWBQEAZABDqAVDml5MQWGTBT8pwlgmAAAAAMIKQwUBAGQA5OcFQwMQW0EE0DO/edBbJgAAAABQCgwFAQBkAIZeBkMXcTtBjVeTwDvdXiYAAAAArAo5BQEAZADl/gZDQBQ5QeEFDL/c6mEmAAAAAFAKDAUBAGQAetgFQ0ZaK0GzhSzA5fVkJgAAAABJCgkFAQBkAC8BBUOfBgdBIRcxwHcGaCYAAAAAfgojBQEAZACBEQRDD3geQdeZ3r8nFWsmAAAAACwK+wQBAGQADogEQ/gqEkH/9VHAhh9uJgAAAABgChQFAQBkAPorBUPtAiBBudjvvrgscSYAAAAAegohBQEAZAB3hwRD51waQYC9E8ACO3QmAAAAAG8KGwUBAGQAHWsEQ5A7BEHR7kfAqkl3JgAAAAAnCvgEAQBkAHzAA0PuVe5AoXZvwOJTeiYAAAAAxAnHBAEAZADiEwNDkq3OQK86psDRXn0mAAAAACwK+gQBAGQAWlIEQ/eh8EBde6O/\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                  \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_NIR.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100048_0000_NIR.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:10:45",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:00:48",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000438462)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(81.599)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (47.3399)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (55.7983)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(18.2546)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (0) (48)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "B830E7D79B2A98765C7D5B4070DC5E24",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(11.1553)",
+    "EXIF_SpectralSensitivity": "790 nm",
+    "EXIF_SubSecTime": "198617",
+    "EXIF_SubSecTime_Digitized": "878239",
+    "EXIF_SubSecTime_Original": "198617"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+###########################################################################
+SEQUENCE : 0089
+###########################################################################
+
+---------------------------------------------------------------------------
+BANDE : GRE
+FICHIER : IMG_191106_100657_0089_GRE.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "550 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:06:57",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-161.058395\"\n Camera:IrradiancePitch=\"17.300976\"\n Camera:IrradianceRoll=\"1.670297\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"0\"\n Camera:Yaw=\"-161.490997\"\n Camera:Pitch=\"2.307000\"\n Camera:Roll=\"1.596000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"65.909119\"\n Camera:LineReadoutTime=\"23076\"\n Camera:PrincipalPoint=\"2.311112,1.883681\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1646.995263914,0,0,1646.995263914\"\n Camera:FisheyePolynomial=\"0,1,0.013170336,-0.141357046\"\n Camera:GPSXYAccuracy=\"0.573000\"\n Camera:GPSZAccuracy=\"0.930000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"52D4C7CC0C149D715B78E4C267FEEC81\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,13,1,1,600,343,36,2,600,5848,643,3,600,65535,15797\"\n Camera:CalibrationMeasurement=\"1,0.00628930817610063,495\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,14,1\r,1,600,345,41\r,2,600,5775,671\r,3,600,65535,16922\r\"\n Camera:IrradianceSensitivitiesGolden=\"282.38768,54.2517112\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>350570.270663024,3266.195699716968,5090.388933475975\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Green</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>550.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>74.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7112500796175818,1.0029743219631202,-1.6644424521350065,1.3068914414350388,-0.6704316477608886,0.4649764639607605,-0.5149385654262065,0.0880010073407530,-0.0313612739711152,-0.8507882747434717,0.7586841318724558,0.0756300379250413,0.9656266435557901,-0.9900143331300352,0.0770672623987198</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>577,403</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nQb1yPAAAAAA/CbUAAQBkAIO0DkPK8w1BpyevwCu5dTwAAAAAJwm0AAEAZAC4ExBDA/kEQcZuhMDtxXg8AAAAAGsJuAABAGQA3EoTQ1PyHUGa+Y6/G9V7PAAAAACkCb0AAQBkAAymFENBizZBPVqgvjnyfjwAAAAAgAm6AAEAZABg+xJD0IBXQYctqcAb9IE8AAAAADYJtAABAGQAHtEQQ/VDNkHVZve/0wmFPAAAAABhCbcAAQBkALHzDkP9Sz1BKXygvw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n      \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_GRE.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_GRE.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:16:55",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:06:57",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000184615)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(80.5)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (49.3843)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (49.1844)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(31.1954)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (6) (57)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "7C7F53AB22C03003834E551F3E05CC95",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(12.4032)",
+    "EXIF_SpectralSensitivity": "550 nm",
+    "EXIF_SubSecTime": "824639",
+    "EXIF_SubSecTime_Digitized": "496661",
+    "EXIF_SubSecTime_Original": "824639"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : RED
+FICHIER : IMG_191106_100657_0089_RED.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "660 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:06:57",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-161.058395\"\n Camera:IrradiancePitch=\"17.300976\"\n Camera:IrradianceRoll=\"1.670297\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"1\"\n Camera:Yaw=\"-161.490997\"\n Camera:Pitch=\"2.307000\"\n Camera:Roll=\"1.596000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"64.545471\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.296483239006418,0.0775795258267056,0.0690937972613575\"\n Camera:PrincipalPoint=\"2.35189,1.860177\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1656.131697325,0,0,1656.131697325\"\n Camera:FisheyePolynomial=\"0,1,0.013229481,-0.142634112\"\n Camera:GPSXYAccuracy=\"0.573000\"\n Camera:GPSZAccuracy=\"0.930000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"52D4C7CC0C149D715B78E4C267FEEC81\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,30,7,1,600,748,176,2,600,12716,2940,3,600,65535,65535\"\n Camera:CalibrationMeasurement=\"1,0.00311526479750779,511\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,33,8\r,1,600,818,210\r,2,600,13685,3462\r,3,600,65535,65535\r\"\n Camera:IrradianceSensitivitiesGolden=\"367.84662,97.5327952\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>295062.84591040394,4699.920860650518,2913.837270543689\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Red</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>660.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>75.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7287204197395661,1.0010364938152081,-1.7792911838923517,1.5756625665708353,-0.7570874398519276,0.3937579280886791,-0.4979100495846166,0.2258925832974301,-0.1292036159497072,-0.7732305147637979,0.5596610851744382,0.0605778565276647,1.0346494143200009,-0.7159146982194351,-0.1726510740883038</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>1086,31,138,103,875,132,563,885,1113,932</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nQb1yPAAAAABWC4ICAQBkAIO0DkPK8w1BpyevwCu5dTwAAAAAQgt9AgEAZAC4ExBDA/kEQcZuhMDtxXg8AAAAAIoLjQIBAGQA3EoTQ1PyHUGa+Y6/G9V7PAAAAADXC54CAQBkAAymFENBizZBPVqgvjnyfjwAAAAAnwuSAgEAZABg+xJD0IBXQYctqcAb9IE8AAAAAFoLgwIBAGQAHtEQQ/VDNkHVZve/0wmFPAAAAAB7C4oCAQBkALHzDkP9Sz1BKXygvw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                       \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_RED.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_RED.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:16:55",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:06:57",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000553846)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(80.5)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (49.3843)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (49.1844)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(31.1954)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (6) (57)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "A28118D6B6895E7B45FFDC96C535A1F4",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(10.8182)",
+    "EXIF_SpectralSensitivity": "660 nm",
+    "EXIF_SubSecTime": "821561",
+    "EXIF_SubSecTime_Digitized": "496661",
+    "EXIF_SubSecTime_Original": "821561"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : REG
+FICHIER : IMG_191106_100657_0089_REG.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "735 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:06:57",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-161.058395\"\n Camera:IrradiancePitch=\"17.300976\"\n Camera:IrradianceRoll=\"1.670297\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"2\"\n Camera:Yaw=\"-161.490997\"\n Camera:Pitch=\"2.307000\"\n Camera:Roll=\"1.596000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"67.142853\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.0369890203590943,-0.0457207217589037,0.0877762657932028\"\n Camera:PrincipalPoint=\"2.340242,1.910175\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1659.302783411,0,0,1659.302783411\"\n Camera:FisheyePolynomial=\"0,1,0.010949828,-0.138282297\"\n Camera:GPSXYAccuracy=\"0.573000\"\n Camera:GPSZAccuracy=\"0.930000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"52D4C7CC0C149D715B78E4C267FEEC81\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,10,4,1,600,256,105,2,600,4343,1761,3,600,65535,42850\"\n Camera:CalibrationMeasurement=\"1,0.0144927536231884,531\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,8,3\r,1,600,212,84\r,2,600,3537,1380\r,3,600,65535,34176\r\"\n Camera:IrradianceSensitivitiesGolden=\"114.849048,43.9905624\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>83293.92871009294,4953.444752020806,648.4517396391733\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Red edge</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>735.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>10.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>74.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7199003027549731,1.1710526780455064,-2.1557080837633666,1.9825847560880445,-0.9727693192215836,0.5242696171055437,-0.7721513853311731,0.5180656263447925,-0.2307231848817287,-1.3654965178397713,1.1177609354056386,0.0643175620424751,1.5245039413395438,-1.2683898219022649,-0.0860296363926711</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>60,537,1005,694</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nQb1yPAAAAADYAhwBAQBkAIO0DkPK8w1BpyevwCu5dTwAAAAA0wIaAQEAZAC4ExBDA/kEQcZuhMDtxXg8AAAAAPACJQEBAGQA3EoTQ1PyHUGa+Y6/G9V7PAAAAAD/AisBAQBkAAymFENBizZBPVqgvjnyfjwAAAAA7gIcAQEAZABg+xJD0IBXQYctqcAb9IE8AAAAANUCGwEBAGQAHtEQQ/VDNkHVZve/0wmFPAAAAADjAiEBAQBkALHzDkP9Sz1BKXygvw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n         \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_REG.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_REG.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:16:55",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:06:57",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.00159231)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(80.5)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (49.3843)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (49.1844)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(31.1954)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (6) (57)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "8999FE626CD011EFA6D631A1598F5F56",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(9.29467)",
+    "EXIF_SpectralSensitivity": "735 nm",
+    "EXIF_SubSecTime": "821363",
+    "EXIF_SubSecTime_Digitized": "496661",
+    "EXIF_SubSecTime_Original": "821363"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : NIR
+FICHIER : IMG_191106_100657_0089_NIR.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "790 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:06:57",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-161.058395\"\n Camera:IrradiancePitch=\"17.300976\"\n Camera:IrradianceRoll=\"1.670297\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"3\"\n Camera:Yaw=\"-161.490997\"\n Camera:Pitch=\"2.307000\"\n Camera:Roll=\"1.596000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"67.000000\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.440631178770898,-0.209049976611507,0.0726561165550952\"\n Camera:PrincipalPoint=\"2.377231,1.910893\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1651.837281408,0,0,1651.837281408\"\n Camera:FisheyePolynomial=\"0,1,0.015436115,-0.148050995\"\n Camera:GPSXYAccuracy=\"0.573000\"\n Camera:GPSZAccuracy=\"0.930000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"52D4C7CC0C149D715B78E4C267FEEC81\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,40,20,1,600,996,496,2,600,17060,8265,3,600,65535,65535\"\n Camera:CalibrationMeasurement=\"1,0.00427350427350427,499\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,38,19\r,1,600,947,486\r,2,600,15769,7882\r,3,600,65535,65535\"\n Camera:IrradianceSensitivitiesGolden=\"614.221848,312.698984\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>297483.5831981083,4992.104305104902,2874.2711242474256\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>NIR</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>790.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>76.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7330394712308970,1.2033378707503366,-2.5150621978022691,2.6099075814655466,-1.2431952915259921,0.4977865020318936,-0.7949094573349318,0.5973571896916126,-0.2847446532628041,-1.2565288880231411,1.1216989197978078,0.0004844658883251,1.3635988475623524,-1.1820644247552985,-0.0475084211620760</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>729,191,1094,580</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\nQb1yPAAAAAAcCu0EAQBkAIO0DkPK8w1BpyevwCu5dTwAAAAA/wnfBAEAZAC4ExBDA/kEQcZuhMDtxXg8AAAAAGwKFAUBAGQA3EoTQ1PyHUGa+Y6/G9V7PAAAAACiCi8FAQBkAAymFENBizZBPVqgvjnyfjwAAAAAGArrBAEAZABg+xJD0IBXQYctqcAb9IE8AAAAABAK5wQBAGQAHtEQQ/VDNkHVZve/0wmFPAAAAAA9Cv4EAQBkALHzDkP9Sz1BKXygvw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n        \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_NIR.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_100657_0089_NIR.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:16:55",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:06:57",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000207692)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(80.5)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (49.3843)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (49.1844)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(31.1954)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (6) (57)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "B01875B33D7DE7B0DD2544CEBB08CA62",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(12.2333)",
+    "EXIF_SpectralSensitivity": "790 nm",
+    "EXIF_SubSecTime": "817202",
+    "EXIF_SubSecTime_Digitized": "496661",
+    "EXIF_SubSecTime_Original": "817202"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+###########################################################################
+SEQUENCE : 0178
+###########################################################################
+
+---------------------------------------------------------------------------
+BANDE : GRE
+FICHIER : IMG_191106_101316_0178_GRE.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "550 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:13:16",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-103.754387\"\n Camera:IrradiancePitch=\"18.958036\"\n Camera:IrradianceRoll=\"3.129768\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"0\"\n Camera:Yaw=\"-104.566017\"\n Camera:Pitch=\"3.979001\"\n Camera:Roll=\"2.967000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"70.681824\"\n Camera:LineReadoutTime=\"23076\"\n Camera:PrincipalPoint=\"2.311112,1.883681\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1646.995263914,0,0,1646.995263914\"\n Camera:FisheyePolynomial=\"0,1,0.013170336,-0.141357046\"\n Camera:GPSXYAccuracy=\"0.559000\"\n Camera:GPSZAccuracy=\"0.880000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"B196B1CDC0D086C58DD40756FDA4C516\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,13,1,1,600,343,36,2,600,5848,643,3,600,65535,15797\"\n Camera:CalibrationMeasurement=\"1,0.00628930817610063,495\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,14,1\r,1,600,345,41\r,2,600,5775,671\r,3,600,65535,16922\r\"\n Camera:IrradianceSensitivitiesGolden=\"282.38768,54.2517112\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>350570.270663024,3266.195699716968,5090.388933475975\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Green</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>550.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>74.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7112500796175818,1.0029743219631202,-1.6644424521350065,1.3068914414350388,-0.6704316477608886,0.4649764639607605,-0.5149385654262065,0.0880010073407530,-0.0313612739711152,-0.8507882747434717,0.7586841318724558,0.0756300379250413,0.9656266435557901,-0.9900143331300352,0.0770672623987198</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>577,403</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\ni3z3UgAAAADSCb8AAQBkAGOmHEN4o1tBkbm8v7OJ+lIAAAAAiAm5AAEAZAAIWhpDHspKQWRfRMDgh/1SAAAAAJcJugABAGQABlkZQya/M0F2Xz+/iJgAUwAAAABYCbUAAQBkAGAeGUPvBBNBouNmwAGzA1MAAAAAdgm4AAEAZABF1hpDWg0QQTTpEsB3tgZTAAAAAFAJtQABAGQACwkcQ47GMEE54K/AY80JUwAAAACLCbkAAQBkADHcG0M97x1BtkKCwFnRDFMAAAAAcAm3AAEAZAC9SBlDXMUaQa9PncCs4A9TAAAAADoJswABAGQA6KMYQ9+/CUGpLHjAYvISUwAAAAAnCbIAAQBkAH5mG0MStT1BKbu5vw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                              \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_GRE.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_GRE.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:23:13",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:13:16",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000184615)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(83.699)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (50.8506)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (42.6173)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(22.8567)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (13) (16)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "0E3C51555FA35AFFA2840F2AB64D9333",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(12.4032)",
+    "EXIF_SpectralSensitivity": "550 nm",
+    "EXIF_SubSecTime": "135272",
+    "EXIF_SubSecTime_Digitized": "811955",
+    "EXIF_SubSecTime_Original": "135272"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : RED
+FICHIER : IMG_191106_101316_0178_RED.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "660 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:13:16",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-103.754387\"\n Camera:IrradiancePitch=\"18.958036\"\n Camera:IrradianceRoll=\"3.129768\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"1\"\n Camera:Yaw=\"-104.566017\"\n Camera:Pitch=\"3.979001\"\n Camera:Roll=\"2.967000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"69.318207\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.296483239006418,0.0775795258267056,0.0690937972613575\"\n Camera:PrincipalPoint=\"2.35189,1.860177\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1656.131697325,0,0,1656.131697325\"\n Camera:FisheyePolynomial=\"0,1,0.013229481,-0.142634112\"\n Camera:GPSXYAccuracy=\"0.559000\"\n Camera:GPSZAccuracy=\"0.880000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"B196B1CDC0D086C58DD40756FDA4C516\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,30,7,1,600,748,176,2,600,12716,2940,3,600,65535,65535\"\n Camera:CalibrationMeasurement=\"1,0.00311526479750779,511\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,33,8\r,1,600,818,210\r,2,600,13685,3462\r,3,600,65535,65535\r\"\n Camera:IrradianceSensitivitiesGolden=\"367.84662,97.5327952\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>295062.84591040394,4699.920860650518,2913.837270543689\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Red</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>660.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>75.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7287204197395661,1.0010364938152081,-1.7792911838923517,1.5756625665708353,-0.7570874398519276,0.3937579280886791,-0.4979100495846166,0.2258925832974301,-0.1292036159497072,-0.7732305147637979,0.5596610851744382,0.0605778565276647,1.0346494143200009,-0.7159146982194351,-0.1726510740883038</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>1086,31,138,103,875,132,563,885,1113,932</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\ni3z3UgAAAAAWDKUCAQBkAGOmHEN4o1tBkbm8v7OJ+lIAAAAArguOAgEAZAAIWhpDHspKQWRfRMDgh/1SAAAAAMsLlAIBAGQABlkZQya/M0F2Xz+/iJgAUwAAAACaC4oCAQBkAGAeGUPvBBNBouNmwAGzA1MAAAAAfAuDAgEAZABF1hpDWg0QQTTpEsB3tgZTAAAAAH8LgwIBAGQACwkcQ47GMEE54K/AY80JUwAAAAClC4wCAQBkADHcG0M97x1BtkKCwFnRDFMAAAAAuguRAgEAZAC9SBlDXMUaQa9PncCs4A9TAAAAAGALfQIBAGQA6KMYQ9+/CUGpLHjAYvISUwAAAABCC3YCAQBkAH5mG0MStT1BKbu5vw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                           \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_RED.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_RED.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:23:13",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:13:16",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.0006)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(83.699)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (50.8506)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (42.6173)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(22.8567)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (13) (16)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "8E0E6358B58D839B11E6D51F890682FA",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(10.7027)",
+    "EXIF_SpectralSensitivity": "660 nm",
+    "EXIF_SubSecTime": "135091",
+    "EXIF_SubSecTime_Digitized": "811955",
+    "EXIF_SubSecTime_Original": "135091"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : REG
+FICHIER : IMG_191106_101316_0178_REG.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "735 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:13:16",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-103.754387\"\n Camera:IrradiancePitch=\"18.958036\"\n Camera:IrradianceRoll=\"3.129768\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"2\"\n Camera:Yaw=\"-104.566017\"\n Camera:Pitch=\"3.979001\"\n Camera:Roll=\"2.967000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"71.428558\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.0369890203590943,-0.0457207217589037,0.0877762657932028\"\n Camera:PrincipalPoint=\"2.340242,1.910175\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1659.302783411,0,0,1659.302783411\"\n Camera:FisheyePolynomial=\"0,1,0.010949828,-0.138282297\"\n Camera:GPSXYAccuracy=\"0.559000\"\n Camera:GPSZAccuracy=\"0.880000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"B196B1CDC0D086C58DD40756FDA4C516\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,10,4,1,600,256,105,2,600,4343,1761,3,600,65535,42850\"\n Camera:CalibrationMeasurement=\"1,0.0144927536231884,531\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,8,3\r,1,600,212,84\r,2,600,3537,1380\r,3,600,65535,34176\r\"\n Camera:IrradianceSensitivitiesGolden=\"114.849048,43.9905624\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>83293.92871009294,4953.444752020806,648.4517396391733\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>Red edge</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>735.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>10.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>74.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7199003027549731,1.1710526780455064,-2.1557080837633666,1.9825847560880445,-0.9727693192215836,0.5242696171055437,-0.7721513853311731,0.5180656263447925,-0.2307231848817287,-1.3654965178397713,1.1177609354056386,0.0643175620424751,1.5245039413395438,-1.2683898219022649,-0.0860296363926711</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>60,537,1005,694</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\ni3z3UgAAAAALAy8BAQBkAGOmHEN4o1tBkbm8v7OJ+lIAAAAA8AIkAQEAZAAIWhpDHspKQWRfRMDgh/1SAAAAAPgCJwEBAGQABlkZQya/M0F2Xz+/iJgAUwAAAADgAh4BAQBkAGAeGUPvBBNBouNmwAGzA1MAAAAA4wIkAQEAZABF1hpDWg0QQTTpEsB3tgZTAAAAAOYCIAEBAGQACwkcQ47GMEE54K/AY80JUwAAAADrAiIBAQBkADHcG0M97x1BtkKCwFnRDFMAAAAA9gInAQEAZAC9SBlDXMUaQa9PncCs4A9TAAAAAN4CHQEBAGQA6KMYQ9+/CUGpLHjAYvISUwAAAADYAhsBAQBkAH5mG0MStT1BKbu5vw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                 \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_REG.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_REG.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:23:13",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:13:16",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.00145385)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(83.699)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (50.8506)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (42.6173)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(22.8567)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (13) (16)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "3680E921DA2EFA13FD1E58035946BE48",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(9.42591)",
+    "EXIF_SpectralSensitivity": "735 nm",
+    "EXIF_SubSecTime": "134950",
+    "EXIF_SubSecTime_Digitized": "811955",
+    "EXIF_SubSecTime_Original": "134950"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}
+
+---------------------------------------------------------------------------
+BANDE : NIR
+FICHIER : IMG_191106_101316_0178_NIR.TIF
+---------------------------------------------------------------------------
+
+1. PROPRIETES GENERALES
+Dimensions : 1280 x 960
+Nombre de bandes : 1
+Type de données : ('uint16',)
+CRS : None
+Transform : | 1.00, 0.00, 0.00|
+| 0.00, 1.00, 0.00|
+| 0.00, 0.00, 1.00|
+NoData : None
+Driver : GTiff
+Compression : None
+Résolution : (1.0, 1.0)
+Bounds : BoundingBox(left=0.0, bottom=960.0, right=1280.0, top=0.0)
+Scales : (1.0,)
+Offsets : (0.0,)
+Units : (None,)
+Color interpretation : (<ColorInterp.gray: 1>,)
+
+2. TAGS PRINCIPAUX
+{
+    "TIFFTAG_IMAGEDESCRIPTION": "790 nm",
+    "TIFFTAG_SOFTWARE": "v1.7.1",
+    "TIFFTAG_DATETIME": "2019:11:06 10:13:16",
+    "TIFFTAG_MINSAMPLEVALUE": "0"
+}
+
+3. NAMESPACES DISPONIBLES
+Namespaces : ['xml:XMP', 'IMAGE_STRUCTURE', 'DERIVED_SUBDATASETS', 'EXIF']
+
+--- NAMESPACE : xml:XMP ---
+{
+    "xml:XMP": "<?xpacket begin=\"﻿\" id=\"W5M0MpCehiHzreSzNTczkc9d\"?>\n<x:xmpmeta xmlns:x=\"adobe:ns:meta/\">\n <rdf:RDF xmlns:rdf=\"http://www.w3.org/1999/02/22-rdf-syntax-ns#\">\n<rdf:Description rdf:about=\"\"\n xmlns:Camera=\"http://pix4d.com/camera/1.0/\"\n Camera:IrradianceYaw=\"-103.754387\"\n Camera:IrradiancePitch=\"18.958036\"\n Camera:IrradianceRoll=\"3.129768\"\n Camera:RigName=\"Sequoia\"\n Camera:RigCameraIndex=\"3\"\n Camera:Yaw=\"-104.566017\"\n Camera:Pitch=\"3.979001\"\n Camera:Roll=\"2.967000\"\n Camera:BandGain=\"1.000000\"\n Camera:SensorTemperature=\"71.500000\"\n Camera:LineReadoutTime=\"23076\"\n Camera:RigRelatives=\"-0.440631178770898,-0.209049976611507,0.0726561165550952\"\n Camera:PrincipalPoint=\"2.377231,1.910893\"\n Camera:ModelType=\"fisheye\"\n Camera:FisheyeAffineSymmetric=\"1\"\n Camera:FisheyeAffineMatrix=\"1651.837281408,0,0,1651.837281408\"\n Camera:FisheyePolynomial=\"0,1,0.015436115,-0.148050995\"\n Camera:GPSXYAccuracy=\"0.559000\"\n Camera:GPSZAccuracy=\"0.880000\"\n Camera:FlightUUID=\"CDBD91B58DB38FBCF97CA4CE9C41AAA2\"\n Camera:CaptureUUID=\"B196B1CDC0D086C58DD40756FDA4C516\"\n Camera:SunshineSerialNumber=\"PI040379BB7I005954\"\n Camera:IrradianceCalibrationMeasurement=\"0,600,40,20,1,600,996,496,2,600,17060,8265,3,600,65535,65535\"\n Camera:CalibrationMeasurement=\"1,0.00427350427350427,499\"\n Camera:CalibrationPicture=\"0\"\n Camera:IrradianceCalibrationMeasurementGolden=\"0,600,38,19\r,1,600,947,486\r,2,600,15769,7882\r,3,600,65535,65535\"\n Camera:IrradianceSensitivitiesGolden=\"614.221848,312.698984\"\n Camera:IrradianceUnitScale=\"1.7873713395012918\"\n xmlns:Platform=\"http://pix4d.com/platform/1.0/\"\n Platform:Manufacturer=\"Parrot\"\n Platform:Model=\"Disco\"\n Platform:swVersion=\"1.7.1\"\n Platform:Serial=\"PI040435AA8C054681\"\n Camera:IrradianceRelativeRotation=\"173,0,0\"\n >\n<Camera:SensorModel>\n<rdf:Seq>\n<rdf:li>297483.5831981083,4992.104305104902,2874.2711242474256\r</rdf:li>\n</rdf:Seq>\n</Camera:SensorModel>\n<Camera:BandName>\n<rdf:Seq>\n<rdf:li>NIR</rdf:li>\n</rdf:Seq>\n</Camera:BandName>\n<Camera:CentralWavelength>\n<rdf:Seq>\n<rdf:li>790.000000</rdf:li>\n</rdf:Seq>\n</Camera:CentralWavelength>\n<Camera:WavelengthFWHM>\n<rdf:Seq>\n<rdf:li>40.000000</rdf:li>\n</rdf:Seq>\n</Camera:WavelengthFWHM>\n<Camera:BlackCurrent>\n<rdf:Seq>\n<rdf:li>76.000000</rdf:li>\n</rdf:Seq>\n</Camera:BlackCurrent>\n<Camera:VignettingPolynomial2DName>\n<rdf:Seq>\n<rdf:li>0,0,1,0,2,0,3,0,4,0,0,1,0,2,0,3,0,4,1,1,1,2,1,3,2,1,2,2,3,1</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2DName>\n<Camera:VignettingPolynomial2D>\n<rdf:Seq>\n<rdf:li>0.7330394712308970,1.2033378707503366,-2.5150621978022691,2.6099075814655466,-1.2431952915259921,0.4977865020318936,-0.7949094573349318,0.5973571896916126,-0.2847446532628041,-1.2565288880231411,1.1216989197978078,0.0004844658883251,1.3635988475623524,-1.1820644247552985,-0.0475084211620760</rdf:li>\n</rdf:Seq>\n</Camera:VignettingPolynomial2D>\n<Camera:InvalidPixel>\n<rdf:Seq>\n<rdf:li>729,191,1094,580</rdf:li>\n</rdf:Seq>\n</Camera:InvalidPixel>\n<Camera:IrradianceList>\ni3z3UgAAAADUCkAFAQBkAGOmHEN4o1tBkbm8v7OJ+lIAAAAAiAobBQEAZAAIWhpDHspKQWRfRMDgh/1SAAAAAI4KHgUBAGQABlkZQya/M0F2Xz+/iJgAUwAAAABMCv0EAQBkAGAeGUPvBBNBouNmwAGzA1MAAAAAbwoPBQEAZABF1hpDWg0QQTTpEsB3tgZTAAAAAD8K+AQBAGQACwkcQ47GMEE54K/AY80JUwAAAACPCh4FAQBkADHcG0M97x1BtkKCwFnRDFMAAAAAWwoFBQEAZAC9SBlDXMUaQa9PncCs4A9TAAAAADcK9AQBAGQA6KMYQ9+/CUGpLHjAYvISUwAAAAAfCugEAQBkAH5mG0MStT1BKbu5vw==\n</Camera:IrradianceList>\n</rdf:Description>\n</rdf:RDF>\n</x:xmpmeta>\n                                                                                                    \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                   \n                                                                                                \n<?xpacket end=\"w\"?>"
+}
+
+--- NAMESPACE : IMAGE_STRUCTURE ---
+{
+    "INTERLEAVE": "BAND"
+}
+
+--- NAMESPACE : DERIVED_SUBDATASETS ---
+{
+    "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_NIR.TIF",
+    "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from C:\\Users\\diagn\\Multispectral_Drone_Project_V2\\01_DATA\\ORIGINAL\\IMG_191106_101316_0178_NIR.TIF"
+}
+
+--- NAMESPACE : EXIF ---
+{
+    "EXIF_ApertureValue": "(2.27501)",
+    "EXIF_BodySerialNumber": "PI040378AE7K007136",
+    "EXIF_DateTimeDigitized": "1970:01:01 00:23:13",
+    "EXIF_DateTimeOriginal": "2019:11:06 10:13:16",
+    "EXIF_ExposureMode": "0",
+    "EXIF_ExposureTime": "(0.000184615)",
+    "EXIF_FNumber": "(2.2)",
+    "EXIF_FocalLength": "(3.98)",
+    "EXIF_FocalLengthIn35mmFilm": "30",
+    "EXIF_FocalPlaneResolutionUnit": "4",
+    "EXIF_FocalPlaneXResolution": "(266.667)",
+    "EXIF_FocalPlaneYResolution": "(266.667)",
+    "EXIF_GPSAltitude": "(83.699)",
+    "EXIF_GPSAltitudeRef": "0x00",
+    "EXIF_GPSDateStamp": "2019:11:06",
+    "EXIF_GPSLatitude": "(16) (23) (50.8506)",
+    "EXIF_GPSLatitudeRef": "N",
+    "EXIF_GPSLongitude": "(16) (1) (42.6173)",
+    "EXIF_GPSLongitudeRef": "W",
+    "EXIF_GPSMapDatum": "WGS-84",
+    "EXIF_GPSSpeed": "(22.8567)",
+    "EXIF_GPSSpeedRef": "K",
+    "EXIF_GPSStatus": "A",
+    "EXIF_GPSTimeStamp": "(10) (13) (16)",
+    "EXIF_GPSVersionID": "0x02 0x02 0x00 0x00",
+    "EXIF_ImageUniqueID": "774CF4A627CB3052527EC541392EA28A",
+    "EXIF_ISOSpeedRatings": "100",
+    "EXIF_MakerNote": "0.2",
+    "EXIF_MaxApertureValue": "(2.27501)",
+    "EXIF_PixelXDimension": "1280",
+    "EXIF_PixelYDimension": "960",
+    "EXIF_ShutterSpeedValue": "(12.4032)",
+    "EXIF_SpectralSensitivity": "790 nm",
+    "EXIF_SubSecTime": "132276",
+    "EXIF_SubSecTime_Digitized": "811955",
+    "EXIF_SubSecTime_Original": "132276"
+}
+
+4. TAGS DE LA BANDE 1
+{}
+
+5. PROFIL TIFF
+{
+    "driver": "GTiff",
+    "dtype": "uint16",
+    "nodata": "None",
+    "width": "1280",
+    "height": "960",
+    "count": "1",
+    "crs": "None",
+    "transform": "| 1.00, 0.00, 0.00|\n| 0.00, 1.00, 0.00|\n| 0.00, 0.00, 1.00|",
+    "blockxsize": "1280",
+    "blockysize": "3",
+    "tiled": "False",
+    "interleave": "band"
+}

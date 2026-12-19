@@ -1,0 +1,7 @@
+﻿scene,indice,moyenne,motif
+0012,NDVI,-0.06176497042179108,Moyenne hors des bornes IQR ; Écart robuste supérieur à 3.5
+0000,NDRE,-0.004401441663503647,Moyenne hors des bornes IQR ; Écart robuste supérieur à 3.5
+0001,NDRE,0.006822892464697361,Moyenne hors des bornes IQR
+0011,NDRE,-0.007946854457259178,Moyenne hors des bornes IQR ; Écart robuste supérieur à 3.5
+0012,NDRE,-0.04306551069021225,Moyenne hors des bornes IQR ; Écart robuste supérieur à 3.5
+0096,NDRE,0.0037501491606235504,Moyenne hors des bornes IQR

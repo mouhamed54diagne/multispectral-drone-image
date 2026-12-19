@@ -1,0 +1,24 @@
+=================================================================
+SYNTHÈSE DU CONTRÔLE QUALITÉ NDVI / NDRE
+=================================================================
+Scènes détectées : 179
+Scènes analysées : 179
+Scènes conformes : 179
+Scènes à vérifier : 0
+Erreurs : 0
+
+--- NDVI ---
+Moyenne des moyennes : 0.5061
+Validité moyenne : 96.96%
+Pixels hors [-1,1] : 0
+
+--- NDRE ---
+Moyenne des moyennes : 0.1050
+Validité moyenne : 97.46%
+Pixels hors [-1,1] : 0
+
+Scènes statistiquement atypiques : 6
+
+ATTENTION : une anomalie statistique est un signal à examiner,
+pas nécessairement une erreur de traitement.
+La validation agronomique nécessite une interprétation terrain.

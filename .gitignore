@@ -1,0 +1,35 @@
+
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Original dataset
+01_DATA/
+
+# Large TIFF processing outputs
+*.TIF
+*.tif
+*.TIFF
+*.tiff
+
+# Large generated visualizations
+09_RESULTS/visualisations/NDVI_NDRE_RGB_V2/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+09_RESULTS/visualisations/COMPARAISON_FINALE/
+

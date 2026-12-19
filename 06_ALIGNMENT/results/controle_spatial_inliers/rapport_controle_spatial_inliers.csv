@@ -1,0 +1,5 @@
+﻿scene,matches,inliers,ratio_inliers,rmse_px,cellules_occupees,couverture_spatiale,Z11,Z12,Z13,Z21,Z22,Z23,Z31,Z32,Z33,image_diagnostic
+0057,130,39,0.3,1.134302020072937,7,0.5326234185157924,0,6,3,1,11,3,0,6,9,C:\Users\diagn\Multispectral_Drone_Project_V2\06_ALIGNMENT\results\controle_spatial_inliers\diagnostic_spatial_0057_NIR.png
+0067,216,52,0.24074074074074073,1.4150375127792358,9,0.8004926147736842,6,4,2,13,6,4,10,3,4,C:\Users\diagn\Multispectral_Drone_Project_V2\06_ALIGNMENT\results\controle_spatial_inliers\diagnostic_spatial_0067_NIR.png
+0125,151,46,0.304635761589404,1.3840645551681519,5,0.6013294958438903,1,0,0,0,6,6,3,0,30,C:\Users\diagn\Multispectral_Drone_Project_V2\06_ALIGNMENT\results\controle_spatial_inliers\diagnostic_spatial_0125_NIR.png
+0126,152,19,0.125,1.2517706155776978,5,0.3362298936052321,0,0,0,2,0,1,2,9,5,C:\Users\diagn\Multispectral_Drone_Project_V2\06_ALIGNMENT\results\controle_spatial_inliers\diagnostic_spatial_0126_NIR.png
